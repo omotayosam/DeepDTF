@@ -27,7 +27,7 @@ GDCS2 - released oct 2023
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-org/deepdtf.git
+git clone https://github.com/omotayosam/DeepDTF.git
 cd deepdtf
 
 # Install dependencies
